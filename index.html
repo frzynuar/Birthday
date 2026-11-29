@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You — A Birthday Letter</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain-overlay"></div>
+<div class="cursor-heart" id="cursorHeart"></div>
+
+<!-- progress / nav -->
+<!-- <nav class="seal-nav" id="sealNav" aria-label="Page progress">
+  <div class="seal" id="seal">
+    <svg viewBox="0 0 100 100" class="seal-ring">
+      <circle cx="50" cy="50" r="46" class="seal-ring-track"/>
+      <circle cx="50" cy="50" r="46" class="seal-ring-fill" id="sealProgress"/>
+    </svg>
+    <span class="seal-heart">&#10084;</span>
+  </div>
+</nav> -->
+
+<main id="pageContainer">
+
+  <!-- ============ PAGE 1 — OPENING / NIGHT SKY ============ -->
+  <section class="page page-1" id="page1" data-page="1">
+    <div class="bg-layer sky-gradient"></div>
+    <canvas class="bg-layer" id="starsCanvas"></canvas>
+    <div class="bg-layer particles-layer" id="particles1"></div>
+    <div class="moon-glow"></div>
+
+    <div class="content content-center">
+      <div class="content content-center countdown-content">
+
+      <p class="eyebrow fade-up">
+          ✦ MENGHITUNG HARI ✦
+      </p>
+
+      <h1 class="hero-title fade-up delay-1">
+          Her Special Day<br>
+          <span class="script">is Coming</span>
+      </h1>
+
+      <p class="hero-sub fade-up delay-2">
+          Sesuatu yang indah sedang menuju untuknya ❤
+      </p>
+
+      <div class="countdown-box fade-up delay-3">
+
+          <div class="time-card">
+              <span id="days">00</span>
+              <small>HARI</small>
+          </div>
+
+          <div class="time-card">
+              <span id="hours">00</span>
+              <small>JAM</small>
+          </div>
+
+          <div class="time-card">
+              <span id="minutes">00</span>
+              <small>MENIT</small>
+          </div>
+
+          <div class="time-card">
+              <span id="seconds">00</span>
+              <small>DETIK</small>
+          </div>
+
+      </div>
+
+      <p class="countdown-text" id="countdownText">
+          beberapa saat lagi...
+      </p>
+
+      <button
+          class="open-btn locked"
+          id="openBtn"
+          disabled>
+          🔒 Tunggu Sampai Waktunya
+      </button>
+
+  </div>
+    </div>
+
+    <!-- <div class="scroll-cue">
+      <span>scroll</span>
+      <div class="scroll-cue-line"></div>
+    </div> -->
+  </section>
+
+  <!-- ============ PAGE 2 — GIFT OPENING ============ -->
+  <section class="page page-2" id="page2">
+
+      <div class="bg-layer gift-gradient"></div>
+      <div class="bg-layer sparkle-layer" id="sparkles2"></div>
+
+      <div class="content content-center">
+
+          <p class="eyebrow">
+              ✦ ADA SESUATU UNTUKMU ✦
+          </p>
+
+          <div class="gift-box-wrap">
+
+              <div class="gift-box" id="giftBox">
+                  <div class="gift-lid"></div>
+                  <div class="gift-base"></div>
+                  <div class="gift-ribbon-v"></div>
+                  <div class="gift-ribbon-h"></div>
+                  <div class="gift-bow"></div>
+                  <div class="gift-glow"></div>
+              </div>
+
+          </div>
+
+          <p class="gift-hint" id="giftHint">
+              ✨ klik untuk membuka hadiahmu ✨
+          </p>
+
+      </div>
+
+  </section>
+
+  <section class="page page-intro" id="page3">
+
+      <div class="bg-layer intro-bg"></div>
+      <div class="bg-layer intro-hearts"></div>
+
+      <!-- FOTO KIRI -->
+      <img src="assets/memory1.jpg"  class="floating-photo photo-left-1"  alt="" decoding="async">
+      <img src="assets/memory2.jpg"  class="floating-photo photo-left-2"  alt="" decoding="async">
+      <img src="assets/memory9.jpg"  class="floating-photo photo-left-3"  alt="" decoding="async">
+
+      <!-- FOTO KANAN -->
+      <img src="assets/memory12.jpg" class="floating-photo photo-right-1" alt="" decoding="async">
+      <img src="assets/memory3.jpg"  class="floating-photo photo-right-2" alt="" decoding="async">
+      <img src="assets/memory6.jpg"  class="floating-photo photo-right-3" alt="" decoding="async">
+
+      <div class="content content-center">
+
+          <p class="eyebrow">
+              ✦ A LOVE LETTER FOR YOU ✦
+          </p>
+
+          <h1 class="hero-title">
+              Your<br>
+              Special Day
+          </h1>
+
+          <p class="hero-sub">
+              Created with love, just for you
+          </p>
+
+          <button class="open-btn" id="letterBtn">
+              ✦ Read My Letter ✦
+          </button>
+
+      </div>
+
+  </section>
+
+  <!-- ============ PAGE 4 — LUXURY LETTER ============ -->
+    <section class="page page-3" id="page4" data-page="4">
+
+    <div class="bg-layer letter-gradient"></div>
+    <div class="bg-layer roses-blur"></div>
+
+    <div class="letter-scroll">
+      <div class="content content-center">
+
+          <div class="letter-card fade-up delay-1">
+
+              <h2 class="birthday-title">
+                  Happy Birthday
+              </h2>
+
+              <div class="typing-box">
+                  <p id="typedLetter"></p>
+              </div>
+
+              <button class="next-btn hidden-btn"
+                      id="memoryBtn">
+                  Our Memories →
+              </button>
+
+          </div>
+
+      </div>
+    </div>
+
+</section>
+
+  <!-- ============ PAGE 4 — OUR MEMORIES ============ -->
+<section class="page page-4" id="page5" data-page="4">
+  <div class="bg-layer memory-gradient"></div>
+  <canvas class="bg-layer" id="memoryStars"></canvas>
+
+  <div class="memory-scroll">
+
+    <div class="memory-header fade-up">
+      <h2 class="memory-title">Our Memories</h2>
+      <p class="memory-sub">✦ every moment captured in love ✦</p>
+    </div>
+
+        <div class="memory-grid fade-up delay-2">
+      <figure class="memory-card"><img src="assets/memory1.jpg"  alt="Memory 1"  loading="lazy" decoding="async"></figure>
+      <figure class="memory-card"><img src="assets/memory2.jpg"  alt="Memory 2"  loading="lazy" decoding="async"></figure>
+      <figure class="memory-card"><img src="assets/memory3.jpg"  alt="Memory 3"  loading="lazy" decoding="async"></figure>
+      <figure class="memory-card"><img src="assets/memory4.jpg"  alt="Memory 4"  loading="lazy" decoding="async"></figure>
+      <figure class="memory-card"><img src="assets/memory5.jpg"  alt="Memory 5"  loading="lazy" decoding="async"></figure>
+      <figure class="memory-card"><img src="assets/memory6.jpg"  alt="Memory 6"  loading="lazy" decoding="async"></figure>
+      <figure class="memory-card"><img src="assets/memory7.jpg"  alt="Memory 7"  loading="lazy" decoding="async"></figure>
+      <figure class="memory-card"><img src="assets/memory8.jpg"  alt="Memory 8"  loading="lazy" decoding="async"></figure>
+      <figure class="memory-card"><img src="assets/memory9.jpg"  alt="Memory 9"  loading="lazy" decoding="async"></figure>
+      <figure class="memory-card"><img src="assets/memory10.jpg" alt="Memory 10" loading="lazy" decoding="async"></figure>
+      <figure class="memory-card"><img src="assets/memory11.jpg" alt="Memory 11" loading="lazy" decoding="async"></figure>
+      <figure class="memory-card"><img src="assets/memory12.jpg" alt="Memory 12" loading="lazy" decoding="async"></figure>
+    </div>
+
+  </div>
+
+  <button class="next-btn" data-next="4">
+      Next →
+  </button>
+</section>
+
+  <!-- ============ PAGE 5 — A MOMENT FOR YOU ============ -->
+<section class="page page-5" id="page6" data-page="5">
+  <div class="bg-layer cinema-gradient"></div>
+  <canvas class="bg-layer" id="videoStars"></canvas>
+
+  <div class="content content-center">
+
+    <div class="video-header fade-up">
+      <h2 class="video-title">A Moment For You</h2>
+      <p class="video-sub">✦ a special video message ✦</p>
+    </div>
+
+    <div class="video-wrap fade-up delay-2">
+
+      <div class="video-frame" id="videoFrame">
+        <video class="film" id="mainVideo" preload="metadata" playsinline poster="assets/memory6.jpg">
+          <source src="assets/video.mp4" type="video/mp4">
+        </video>
+
+        <button class="big-play" id="bigPlay" aria-label="Putar video">&#9654;</button>
+
+        <div class="video-fallback" id="videoFallback">
+          <div class="video-fallback-icon">&#127909;</div>
+          <p class="video-fallback-text">Your video will play here</p>
+          <p class="video-fallback-sub">drop your file in as <code>assets/video.mp4</code></p>
+        </div>
+      </div>
+
+      <div class="video-controls">
+        <button class="mini-play" id="miniPlay" aria-label="Putar/jeda">&#9654;</button>
+        <span class="v-time" id="vTime">0:00 / 0:00</span>
+        <div class="v-progress" id="vProgress">
+          <div class="v-progress-fill" id="vProgressFill"></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <button class="next-btn wish-btn" data-next="5">
+      Birthday Wishes →
+  </button>
+</section>
+
+  <!-- ============ PAGE 7 — BIRTHDAY WISHES ============ -->
+<section class="page page-6" id="page7" data-page="6">
+  <div class="bg-layer wish-gradient"></div>
+  <canvas class="bg-layer" id="wishStars"></canvas>
+  <div class="bg-layer petals-layer" id="petals6"></div>
+
+  <div class="content content-center">
+
+    <div class="wish-card fade-up delay-1">
+
+      <h2 class="wish-title">Birthday Wishes</h2>
+      <p class="wish-greet">Happy Birthday, my love ❤</p>
+
+      <p class="wish-body">
+        Aku doakan kamu selalu bahagia, sehat, sukses, dan dikelilingi
+        kebaikan di babak baru hidupmu. Semoga semua mimpimu terwujud,
+        hari-harimu penuh tawa, dan hatimu selalu menemukan ketenangan.
+        Terima kasih sudah menjadi bagian yang begitu indah dalam hidupku.
+        Tetap bahagia, tetap sehat, dan terus bersinar ya. Aku sayang kamu,
+        selalu. ❤
+      </p>
+
+      <div class="wish-heart">❤</div>
+
+      <button class="next-btn one-more-btn" data-next="6">
+        One more thing +
+      </button>
+
+    </div>
+  </div>
+</section>
+
+  <!-- ============ PAGE 7 — FINALE ============ -->
+  <section class="page page-7" id="page8" data-page="7">
+    <div class="bg-layer finale-gradient"></div>
+    <canvas class="bg-layer" id="finaleCanvas"></canvas>
+    <div class="bg-layer aurora-layer"></div>
+    <div class="bg-layer finale-hearts" id="finaleHearts"></div>
+
+    <div class="content content-center">
+
+      <h2 class="finale-title fade-up delay-1">
+        <span id="finaleTyped"></span><span class="type-caret"></span>
+      </h2>
+
+      <div class="finale-sub fade-up delay-2">
+        <p>Thank you for being part of my life.</p>
+        <p>I hope this little gift can make your special day even more beautiful.</p>
+      </div>
+
+      <p class="finale-forever fade-up delay-3">Forever yours. <span>❤</span></p>
+
+      <button class="replay-btn replay-start fade-up delay-4" id="replayBtn">
+        ↺ Replay from start
+      </button>
+
+    </div>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
