@@ -123,7 +123,7 @@ window.addEventListener('DOMContentLoaded', () => {
 // "Open Your Letter" button -> scroll to page 2
 const openBtn = document.getElementById('openBtn');
 const targetDate = new Date(
-    "2026-12-02T00:00:00"
+    "2026-10-02T00:00:00"
 );
 
 const daysEl = document.getElementById('days');
